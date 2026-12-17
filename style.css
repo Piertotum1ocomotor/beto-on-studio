@@ -541,7 +541,6 @@ body .fm-modal,body .fm-modal .fm-submit,body #themes{border-radius:6px}
 }
 @media(max-width:380px){.bar{gap:6px}.bar .phone{font-size:12px}.bar .theme{border:0;width:22px}}
 
-
 .beton{background:var(--light);--line:color-mix(in srgb,var(--ink) 18%,transparent);font-family:Inter,Arial,sans-serif;font-weight:430}
 .beton .wrap{width:min(89%,1460px)}
 .beton .mast{position:absolute;width:100%;top:0}
@@ -558,7 +557,7 @@ body .fm-modal,body .fm-modal .fm-submit,body #themes{border-radius:6px}
 .beton .btn.quick-btn:hover{background:var(--accent);color:var(--onaccent)}
 .beton .bar .quick-btn{height:40px;font-size:13px;border-radius:18px;padding:0 20px}
 .billboard{position:relative;isolation:isolate;overflow:hidden}
-.billboard:before{content:"";position:absolute;inset:0;background:url(assets/hero.webp) right top/80% auto no-repeat;mix-blend-mode:multiply;z-index:-2;mask-image:linear-gradient(90deg,transparent 20%,black 38%)}
+
 .billboard .wrap{position:relative;padding-top:clamp(112px,9.6vw,175px);padding-bottom:clamp(55px,4vw,85px);min-height:min(44.3vw,900px)}
 .rails{position:absolute;inset:clamp(75px,6.2vw,104px) -2.2vw 0;border-inline:1px solid var(--line);opacity:.42;pointer-events:none;z-index:-1}
 .rails:before,.rails:after{content:"";position:absolute;top:0;width:1px;height:12%;background:var(--line);left:25%}
@@ -627,14 +626,14 @@ body .fm-modal,body .fm-modal .fm-submit,body #themes{border-radius:6px}
 #inquiry #quick{box-shadow:none;width:100%;padding:32px 26px}
 #inquiry #quick h2{font-weight:620;font-size:26px}
 #quick small{display:block;font-size:12px;text-align:center;margin-top:11px;color:var(--muted)}
-@media(min-width:1750px){.billboard:before{background-size:1400px auto;background-position:calc(50% + 179px) top}.billboard .wrap{min-height:750px}}
-@media(max-width:1230px){.beton .brand small{display:none}.beton .bar .quick-btn{padding:0 17px}.beton .wrap{width:92%}.beton .bar{width:94%}.billboard:before{background-position:calc(100% + 3vw) center;background-size:84% auto}.side-link{display:none}.beton .tile strong{font-size:18px}.billboard h1{font-size:5.85vw}.beton .hero-buttons .quick-btn{font-size:14px;padding-inline:19px}}
-@media(max-width:1110px){.beton .cat-btn{margin-left:20px}.beton .brand small{display:block}.beton .equipment{grid-template-columns:2fr 3fr}.beton .billboard:before{background-position:calc(100% + 3vw) top}.beton .focus h2,.quality h2{font-size:30px}.focus{gap:10px}.tile{min-height:250px}.beton .tile strong{font-size:16px}}
-@media(max-width:950px){.beton .equipment{display:block}.beton .equipment>img{width:min(400px,90%);margin:auto;display:block}.billboard h1{font-size:5.7vw}.billboard .wrap{padding-top:95px}.beton .billboard:before{background-size:90% auto;background-position:calc(100% + 8vw) top}.beton .focus{display:grid;grid-template-columns:repeat(3,1fr)}.focus>div{grid-column:1/-1;width:100%;display:grid;grid-template-columns:1fr auto;gap:12px}.focus>div .indexline{grid-column:1/-1}.focus h2 br{display:none}.focus h2 br:after{content:' '}.focus .outline{margin:0}.crosshair{border:0}.beton :is(.focus,.quality) h2{font-size:30px}#production .wrap{grid-template-columns:40% 1fr 26%}.crosshair span,.crosshair i,.crosshair b{display:none}}
+@media(min-width:1750px){.billboard .wrap{min-height:750px}}
+@media(max-width:1230px){.beton .brand small{display:none}.beton .bar .quick-btn{padding:0 17px}.beton .wrap{width:92%}.beton .bar{width:94%}.side-link{display:none}.beton .tile strong{font-size:18px}.billboard h1{font-size:5.85vw}.beton .hero-buttons .quick-btn{font-size:14px;padding-inline:19px}}
+@media(max-width:1110px){.beton .cat-btn{margin-left:20px}.beton .brand small{display:block}.beton .equipment{grid-template-columns:2fr 3fr}.beton .focus h2,.quality h2{font-size:30px}.focus{gap:10px}.tile{min-height:250px}.beton .tile strong{font-size:16px}}
+@media(max-width:950px){.beton .equipment{display:block}.beton .equipment>img{width:min(400px,90%);margin:auto;display:block}.billboard h1{font-size:5.7vw}.billboard .wrap{padding-top:95px}.beton .focus{display:grid;grid-template-columns:repeat(3,1fr)}.focus>div{grid-column:1/-1;width:100%;display:grid;grid-template-columns:1fr auto;gap:12px}.focus>div .indexline{grid-column:1/-1}.focus h2 br{display:none}.focus h2 br:after{content:' '}.focus .outline{margin:0}.crosshair{border:0}.beton :is(.focus,.quality) h2{font-size:30px}#production .wrap{grid-template-columns:40% 1fr 26%}.crosshair span,.crosshair i,.crosshair b{display:none}}
 @media(max-width:740px){
 .beton .brand strong{font-size:26px}.beton .brand small{font-size:8px}
 .beton .bar{height:66px}.beton .desk-contact .phone{font-size:13px}.beton .brand{gap:7px}
-.beton .billboard:before{background-size:auto clamp(310px,61vw,413px);background-position:calc(100% + 10vw) top;mask-image:linear-gradient(90deg,transparent 30%,black 49%)}
+
 .billboard .wrap{padding:94px 0 46px}
 .rails{inset:66px -2% 0}
 .beton .indexline{font-size:10px;letter-spacing:.01em;gap:9px}.indexline i{width:22px}
@@ -651,8 +650,8 @@ body .fm-modal,body .fm-modal .fm-submit,body #themes{border-radius:6px}
 }
 @media(max-width:580px){
 .beton .brand small{font-size:7px}
-.beton .billboard:before{background-size:auto 58vw;background-position:calc(100% + 9vw) 52px;mask-image:linear-gradient(90deg,transparent 30%,black 52%);opacity:1}
-.billboard .wrap{padding:88px 0 38px}.billboard h1{font-size:6.55vw;margin:22px 0 18px}.billboard p{max-width:none;font-size:15px;margin-top:max(60px,calc(39vw - 80px));max-width:350px}
+
+.billboard .wrap{padding:88px 0 38px}.billboard h1{font-size:6.55vw;margin:22px 0 18px}.billboard p{max-width:none;font-size:15px;max-width:350px}
 .beton .hero-buttons{margin-top:18px;gap:18px}.hero-buttons a{font-size:13px;gap:7px}.hero-buttons a svg{width:39px;height:39px;padding:9px}
 .beton .hero-buttons .quick-btn{font-size:14px;height:47px}.fleet{gap:9px;margin-top:19px}.fleet span{font-size:12px}
 #production{clip-path:polygon(0 0,26% 0,33% 6%,44% 6%,49% 2%,100% 2%,100% 100%,36% 100%,29% 95%,0 95%);margin-top:-9px}
@@ -667,23 +666,23 @@ body .fm-modal,body .fm-modal .fm-submit,body #themes{border-radius:6px}
 @media(max-width:375px){.beton .brand small{display:none}.beton .hero-buttons .quick-btn{padding:0 13px}.hero-buttons{gap:10px}.beton .indexline{font-size:9px}.beton #quick h2{font-size:22px}.beton #pumps .pumps article :is(h3,p,button){font-size:12px}.tile strong{font-size:15px}}
 
 .beton .mast{background:color-mix(in srgb,var(--light) 90%,transparent);backdrop-filter:blur(12px)}
-.beton .billboard:before{background-position:right clamp(62px,5vw,88px)}
+
 .billboard h1 br{display:block}
 .side-link{display:none}
 .beton .quality{text-shadow:0 2px 12px #000a}
 #production:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0008,transparent 42%,transparent 59%,#0007);z-index:-1}
-@media(min-width:1700px){.beton .billboard:before{background-position:calc(50% + 179px) 70px}}
-@media(min-width:741px) and (max-width:1050px){.beton .billboard:before{background-position:calc(100% + 4vw) 72px;background-size:84% auto}.indexline i{width:7vw}.billboard h1{font-size:5.65vw}.billboard p{max-width:44%}.billboard p br{display:none}}
+
+@media(min-width:741px) and (max-width:1050px){.indexline i{width:7vw}.billboard h1{font-size:5.65vw}.billboard p{max-width:44%}.billboard p br{display:none}}
 @media(max-width:740px){
- .beton .billboard:before{background-size:87% auto;background-position:calc(100% + 7vw) 63px;mask-image:linear-gradient(90deg,transparent 36%,black 53%)}
+
  .beton .billboard h1{font-size:5.8vw}.beton .billboard .indexline{gap:6px;font-size:clamp(8px,2.1vw,12px)}
- .billboard .indexline i{width:10px}.billboard p{margin-top:calc(26vw - 35px);max-width:90%}
+ .billboard .indexline i{width:10px}.billboard p{max-width:90%}
  .billboard .wrap{padding-top:88px}.hero-buttons{margin-top:17px}.fleet{margin-top:22px}
 }
 @media(max-width:510px){
- .beton .billboard:before{background-size:108% auto;background-position:calc(100% + 19vw) 61px;mask-image:linear-gradient(90deg,transparent 37%,black 53%)}
+
  .beton .billboard h1{font-size:5.98vw;margin-top:18px}
- .billboard p{margin-top:calc(38vw - 43px)}
+
  .billboard .wrap{padding-top:85px}
 }
 .beton #pumps .equipment>img{height:auto;object-fit:contain}
@@ -752,7 +751,7 @@ body .fm-modal,body .fm-modal .fm-submit,body #themes{border-radius:6px}
  .beton .bar .phone{font-size:16px}
  .beton .bar{height:76px}
  .beton .billboard .wrap{padding-top:96px}
- .beton .billboard:before{background-position-y:74px}
+
  .beton .billboard .indexline,.beton .indexline{font-size:12px}
  .beton .billboard .indexline span{font-size:clamp(11px,2.75vw,13px);letter-spacing:0}
  .beton .quality p,.beton .facts-list span,.beton .quality a,.beton .hero-buttons a,.beton #calc label{font-size:14px}
@@ -768,7 +767,7 @@ body .fm-modal,body .fm-modal .fm-submit,body #themes{border-radius:6px}
  .beton .bar{gap:8px}
  .beton .bar .brand strong{font-size:25px}
  .beton .billboard .indexline span{width:49%;letter-spacing:-.015em}
- .beton .billboard p{margin-top:calc(38vw - 55px)}
+
  .beton .quality a{padding-inline:8px}
 }
 @media(max-width:374px){
@@ -789,4 +788,46 @@ body .fm-modal,body .fm-modal .fm-submit,body #themes{border-radius:6px}
 @media(max-width:365px){
  .beton .focus .tile:not(:last-child){padding-inline:8px}
  .beton .focus .tile strong{font-size:14px}
+}
+
+.billboard{background:var(--light)}
+/* The image stays in the flow below the heading on phones. */
+.mixer{
+  position:absolute;
+  z-index:-2;
+  pointer-events:none;
+  width:min(65vw,1066px);
+  right:max(-4.5vw,-74px);
+  bottom:0;
+  mix-blend-mode:multiply;
+  clip-path:polygon(0 0,100% 0,100% 100%,0 100%,2.5% 84%,0 80%);
+}
+.mixer img{display:block;width:100%;height:auto}
+/* Only tint the drum, discharge hopper and chute. Keep the lights and formwork intact. */
+.beton:is([data-theme="0"],[data-theme="1"]) .mixer::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:url(assets/mixer.webp) center/100% 100% no-repeat;
+  clip-path:polygon(0 14%,75% 14%,75% 56.5%,30% 56.5%,10% 75%,0 75%);
+}
+@media(max-width:1230px){
+  .mixer{right:-3vw}
+}
+@media(min-width:741px) and (max-width:1050px){
+  .mixer{width:min(63vw,calc(99vw - 348px))}
+}
+@media(max-width:740px){
+  .beton .billboard .indexline span{width:auto}
+  .beton .billboard h1{font-size:clamp(32px,8.6vw,48px);margin:15px 0 0}
+  .mixer{
+    position:relative;
+    width:min(96vw,510px);
+    margin:calc(max(-14vw,-75px) + 10px) 0 16px;
+    right:auto;
+    left:50%;
+    transform:translateX(-50%);
+    clip-path:polygon(0 18%,100% 18%,100% 100%,4% 100%,0 95%,0 80%);
+  }
+  .beton .billboard p{max-width:100%;margin:0}
 }
