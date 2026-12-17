@@ -1,0 +1,443 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>БЕТО.ON — бетон с доставкой по Санкт-Петербургу и области</title>
+<link rel="preload" as="image" href="assets/hero.webp">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="forms.css">
+</head>
+<body id="top" class="beton">
+<header class="mast">
+<div class="wrap bar">
+<a class="brand" href="#top" aria-label="БЕТО.ON">
+<strong>БЕТО<span>.</span>ON</strong>
+<small>СЕТЬ БЕТОННЫХ<br>ЗАВОДОВ</small>
+</a>
+<button class="cat-btn" aria-expanded="false" aria-controls="mega">Продукция<svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="m6 9 6 6 6-6"/>
+</svg>
+</button>
+<nav>
+<nav>
+<a href="#calc">Калькулятор</a>
+<a href="#pumps">Бетононасосы</a>
+<a href="#delivery">Доставка</a>
+<a href="#contacts">Контакты</a>
+</nav>
+</nav>
+<div class="desk-contact">
+<a class="phone" href="tel:+78120002009">+7 (812) 000-20-09</a>
+</div>
+<button class="theme" aria-label="Выбрать палитру" title="Выбрать палитру" onclick="document.querySelector('#themes').showModal()">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M12 22a1 1 0 0 1 0-20 10 9 0 0 1 10 9 5 5 0 0 1-5 5h-2.25a1.75 1.75 0 0 0-1.4 2.8l.3.4a1.75 1.75 0 0 1-1.4 2.8z"/>
+<circle cx="13.5" cy="6.5" r=".5" fill="currentColor"/>
+<circle cx="17.5" cy="10.5" r=".5" fill="currentColor"/>
+<circle cx="6.5" cy="12.5" r=".5" fill="currentColor"/>
+<circle cx="8.5" cy="7.5" r=".5" fill="currentColor"/>
+</svg>
+</button>
+<button class="btn quick-btn" onclick="document.getElementById('inquiry').showModal()">Оставить заявку</button>
+<button class="mob-menu" aria-label="Меню и каталог" aria-controls="mega" aria-expanded="false">
+<svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M4 5h16"/>
+<path d="M4 12h16"/>
+<path d="M4 19h16"/>
+</svg>
+</button>
+</div>
+<div id="mega" hidden>
+<div class="wrap">
+<div class="row">
+<h3>Каталог продукции</h3>
+<button class="close" aria-label="Закрыть меню">
+<svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M18 6 6 18"/>
+<path d="m6 6 12 12"/>
+</svg>
+</button>
+</div>
+<div id="categories">
+</div>
+<div class="mobnav">
+<a href="#calc">Калькулятор</a>
+<a href="#pumps">Бетононасосы</a>
+<a href="#delivery">Доставка</a>
+<a href="#contacts">Контакты</a>
+<button class="btn request" onclick="openForm('callback')">
+<svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/>
+</svg> Заказать звонок</button>
+<button class="call" onclick="openForm('callback')">Заказать обратный звонок</button>
+</div>
+</div>
+</div>
+</header>
+<main>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+<defs>
+<filter id="ink-steel" color-interpolation-filters="sRGB" x="0" y="0" width="100%" height="100%">
+  <feColorMatrix in="SourceGraphic" type="matrix" values=".98 .12 -.10 0 0   .39 .50 .11 0 0   .07 .18 .75 0 0  0 0 0 1 0" result="tinted"/>
+  <feColorMatrix in="SourceGraphic" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  6 0 -6 1 -1.23" result="pigment" />
+  <feComposite in="tinted" in2="pigment" operator="in"/>
+  <feComposite in2="SourceGraphic" operator="over"/>
+</filter>
+<filter id="ink-steel-boom" color-interpolation-filters="sRGB" x="0" y="0" width="100%" height="100%">
+  <feColorMatrix in="SourceGraphic" type="matrix" values=".98 .12 -.10 0 0   .39 .50 .11 0 0   .07 .18 .75 0 0  0 0 0 1 0" result="tinted"/>
+  <feColorMatrix in="SourceGraphic" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  6 0 -6 1 -1.23" result="pigment" height="61%" y="0"/>
+  <feComposite in="tinted" in2="pigment" operator="in"/>
+  <feComposite in2="SourceGraphic" operator="over"/>
+</filter>
+<filter id="ink-jade" color-interpolation-filters="sRGB" x="0" y="0" width="100%" height="100%">
+  <feColorMatrix in="SourceGraphic" type="matrix" values="-.10 .15 .95 0 0   .34 .54 .12 0 0   .277 .44 .283 0 0  0 0 0 1 0" result="tinted"/>
+  <feColorMatrix in="SourceGraphic" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  6 0 -6 1 -1.23" result="pigment" />
+  <feComposite in="tinted" in2="pigment" operator="in"/>
+  <feComposite in2="SourceGraphic" operator="over"/>
+</filter>
+<filter id="ink-jade-boom" color-interpolation-filters="sRGB" x="0" y="0" width="100%" height="100%">
+  <feColorMatrix in="SourceGraphic" type="matrix" values="-.10 .15 .95 0 0   .34 .54 .12 0 0   .277 .44 .283 0 0  0 0 0 1 0" result="tinted"/>
+  <feColorMatrix in="SourceGraphic" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  6 0 -6 1 -1.23" result="pigment" height="61%" y="0"/>
+  <feComposite in="tinted" in2="pigment" operator="in"/>
+  <feComposite in2="SourceGraphic" operator="over"/>
+</filter>
+</defs>
+</svg>
+<style>
+.beton[data-theme="0"]{--photo-ink:url(#ink-steel);--pump-ink:url(#ink-steel-boom)}
+.beton[data-theme="1"]{--photo-ink:url(#ink-jade);--pump-ink:url(#ink-jade-boom)}
+.beton .billboard::before,.beton #production::before,.beton .tile::before{filter:var(--photo-ink,none)}
+.beton .equipment>img{filter:var(--pump-ink,none)}
+</style>
+<section class="billboard">
+<div class="wrap">
+<div class="rails">
+</div>
+<div class="indexline">
+<span>Вы на сайте<br>завода-производителя</span>
+<i>
+</i> / 01</div>
+<h1>Бетон<br>с доставкой<br>
+<span>в Петербурге</span>
+</h1>
+<p>Доставляем от 5 м³ по Санкт-Петербургу<br>и Ленинградской области.</p>
+<div class="hero-buttons">
+<button class="btn quick-btn" onclick="document.getElementById('inquiry').showModal()">Оставить заявку</button>
+<a href="#calc">
+<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<rect width="16" height="20" x="4" y="2" rx="2"/>
+<line x1="8" x2="16" y1="6" y2="6"/>
+<line x1="16" x2="16" y1="14" y2="18"/>
+<path d="M16 10h.01"/>
+<path d="M12 10h.01"/>
+<path d="M8 10h.01"/>
+<path d="M12 14h.01"/>
+<path d="M8 14h.01"/>
+<path d="M12 18h.01"/>
+<path d="M8 18h.01"/>
+</svg>
+<span>Рассчитать<br>объём</span>
+</a>
+</div>
+<div class="fleet">
+<svg aria-hidden="true" width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M12 16h.01"/>
+<path d="M16 16h.01"/>
+<path d="M3 19a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V8.5a.5.5 0 0 0-.769-.422l-4.462 2.844A.5.5 0 0 1 15 10.5v-2a.5.5 0 0 0-.769-.422L9.77 10.922A.5.5 0 0 1 9 10.5V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2z"/>
+<path d="M8 16h.01"/>
+</svg>
+<span>8 заводов <b>•</b> 63 единицы техники</span>
+</div>
+<a class="side-link" href="#production">О заводах<i>
+</i>
+</a>
+</div>
+</section>
+<section id="production">
+<div class="wrap">
+<div class="quality">
+<div class="indexline">
+<b>/ 02</b> Производство</div>
+<h2>Контроль<br>качества<br>на заводе</h2>
+<p>Выдаём паспорт качества на каждую партию. Бетон без посредников.</p>
+<a href="#catalog">Смотреть каталог</a>
+</div>
+<div class="crosshair">
+<span>
+</span>
+<i>
+</i>
+<i>
+</i>
+<b>
+</b>
+</div>
+<div class="facts-list">
+<div>
+<strong>Производим с 2009 года</strong>
+<span>8 заводов в регионе</span>
+</div>
+<div>
+<strong>Работаем 24/7</strong>
+<span>Приём заявок без выходных</span>
+</div>
+<div>
+<strong>Отгрузка день в день</strong>
+<span>Доставка от 5 м³</span>
+</div>
+</div>
+</div>
+</section>
+<section class="focus wrap">
+<div>
+<div class="indexline">
+<b>/ 03</b> Продукция</div>
+<h2>Бетон, <br>изделия <br>и техника</h2>
+<a class="outline" href="#catalog">Весь каталог</a>
+</div>
+<button class="tile" data-group="0">
+<small>01</small>
+<strong>Товарный бетон</strong>
+<span>+</span>
+</button>
+<button class="tile" data-group="4">
+<small>02</small>
+<strong>Железобетонные изделия</strong>
+<span>+</span>
+</button>
+<button class="tile" onclick="document.getElementById('pumps').scrollIntoView()">
+<small>03</small>
+<strong>Аренда бетононасосов</strong>
+<span>+</span>
+</button>
+</section>
+<dialog id="inquiry" aria-labelledby="quick-title">
+<button class="closeQuick" type="button" aria-label="Закрыть" onclick="this.closest('dialog').close()">
+<svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M18 6 6 18"/>
+<path d="m6 6 12 12"/>
+</svg>
+</button>
+<form id="quick">
+<h2 id="quick-title">Оставить заявку</h2>
+<p>Перезвоним в течение двух минут</p>
+<label>Марка бетона<select id="grade">
+</select>
+</label>
+<label>Номер телефона<input type="tel" autocomplete="tel" placeholder="+7 (___) ___-__-__" required maxlength="24">
+</label>
+<button class="btn" type="submit">Оставить заявку</button>
+</form>
+</dialog>
+<section id="catalog" class="pale pad">
+<div class="wrap">
+<div class="heading">
+<h2>Каталог продукции</h2>
+<a href="#calc" class="link">
+<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<rect width="16" height="20" x="4" y="2" rx="2"/>
+<line x1="8" x2="16" y1="6" y2="6"/>
+<line x1="16" x2="16" y1="14" y2="18"/>
+<path d="M16 10h.01"/>
+<path d="M12 10h.01"/>
+<path d="M8 10h.01"/>
+<path d="M12 14h.01"/>
+<path d="M8 14h.01"/>
+<path d="M12 18h.01"/>
+<path d="M8 18h.01"/>
+</svg> Калькулятор бетона</a>
+</div>
+<div id="filters">
+</div>
+<div class="grid" id="items">
+</div>
+<p class="note">Цены указаны без доставки. Марку и класс бетона выбирайте по проекту.</p>
+</div>
+</section>
+<section class="wrap pad" id="calc">
+<h2>Калькулятор бетона</h2>
+<div class="calc-panel">
+<div class="inputs">
+<label>Конструкция<select id="shape">
+<option>Плита</option>
+<option>Ленточный фундамент</option>
+<option>Цилиндр</option>
+</select>
+</label>
+<label>Марка бетона<select id="mix">
+</select>
+</label>
+<label>
+<span>Длина, м</span>
+<input class="dim" type="text" inputmode="decimal" maxlength="10" value="10">
+</label>
+<label>
+<span>Ширина, м</span>
+<input class="dim" type="text" inputmode="decimal" maxlength="10" value="6">
+</label>
+<label>
+<span>Толщина, м</span>
+<input class="dim" type="text" inputmode="decimal" maxlength="10" value="0,2">
+</label>
+<label>Плотность, кг/м³<input class="dim" inputmode="numeric" maxlength="4" value="2400">
+</label>
+</div>
+<div class="result navy" aria-live="polite">
+<p>Объём к заказу</p>
+<h2 id="volume">
+</h2>
+<p id="cost">
+</p>
+<p class="reserve">Запас +5% и плотность учтены автоматически</p>
+<button class="btn" id="buy">Заказать бетон</button>
+</div>
+</div>
+</section>
+<section id="pumps" class="pale pad">
+<div class="wrap">
+<h2>Аренда бетононасосов</h2>
+<div class="equipment">
+<img src="assets/boom.webp" width="850" height="400" alt="Автобетононасос со сложенной стрелой">
+<div class="grid pumps">
+<article>
+<h3>Стрела 15 м</h3>
+<p>16 000 ₽/смена</p>
+<button class="btn dark" onclick="openForm('order','Аренда бетононасоса · стрела 15 м')">Заказать</button>
+</article>
+<article>
+<h3>Стрела 20 м</h3>
+<p>16 500 ₽/смена</p>
+<button class="btn dark" onclick="openForm('order','Аренда бетононасоса · стрела 20 м')">Заказать</button>
+</article>
+<article>
+<h3>Стрела 24 м</h3>
+<p>18 000 ₽/смена</p>
+<button class="btn dark" onclick="openForm('order','Аренда бетононасоса · стрела 24 м')">Заказать</button>
+</article>
+<article>
+<h3>Стрела 28 м</h3>
+<p>18 000 ₽/смена</p>
+<button class="btn dark" onclick="openForm('order','Аренда бетононасоса · стрела 28 м')">Заказать</button>
+</article>
+<article>
+<h3>Стрела 38 м</h3>
+<p>20 000 ₽/смена</p>
+<button class="btn dark" onclick="openForm('order','Аренда бетононасоса · стрела 38 м')">Заказать</button>
+</article>
+<article>
+<h3>Стрела 42 м</h3>
+<p>24 000 ₽/смена</p>
+<button class="btn dark" onclick="openForm('order','Аренда бетононасоса · стрела 42 м')">Заказать</button>
+</article>
+<article>
+<h3>Стрела 52 м</h3>
+<p>40 000 ₽/смена</p>
+<button class="btn dark" onclick="openForm('order','Аренда бетононасоса · стрела 52 м')">Заказать</button>
+</article>
+<article>
+<h3>Стрела 62 м</h3>
+<p>55 000 ₽/смена</p>
+<button class="btn dark" onclick="openForm('order','Аренда бетононасоса · стрела 62 м')">Заказать</button>
+</article>
+</div>
+</div>
+</div>
+</section>
+<section class="wrap pad split" id="delivery">
+<div>
+<h2>Доставка бетона</h2>
+<p>По Санкт-Петербургу и Ленинградской области от 5 м³. Согласуем время, подъезд миксера и интервал между рейсами. Стоимость зависит от расстояния до ближайшего завода.</p>
+<button class="btn" onclick="openForm('order','Расчёт доставки')">Уточнить стоимость</button>
+</div>
+<div class="rates">
+<div>До 10 км <strong>от 350 ₽/м³</strong>
+</div>
+<div>До 15 км <strong>от 400 ₽/м³</strong>
+</div>
+<div>До 20 км <strong>от 450 ₽/м³</strong>
+</div>
+<div>До 25 км <strong>от 500 ₽/м³</strong>
+</div>
+<div>До 30 км <strong>от 550 ₽/м³</strong>
+</div>
+<div>До 35 км <strong>от 600 ₽/м³</strong>
+</div>
+</div>
+</section>
+</main>
+<footer class="pale" id="contacts">
+<div class="wrap">
+<div class="details">
+<div>
+<a class="brand" href="#top" aria-label="БЕТО.ON">
+<strong>БЕТО<span>.</span>ON</strong>
+<small>СЕТЬ БЕТОННЫХ<br>ЗАВОДОВ</small>
+</a>
+<div>
+<a class="phone" href="tel:+78120002009">+7 (812) 000-20-09</a>
+</div>
+<span class="email">
+<a href="mailto:info@beto-on.example">
+<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/>
+<rect x="2" y="4" width="20" height="16" rx="2"/>
+</svg>info@beto-on.example</a>
+<button aria-label="Скопировать почту" class="copy">
+<svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<rect width="14" height="14" x="8" y="8" rx="2" ry="2"/>
+<path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/>
+</svg>
+</button>
+</span>
+</div>
+<div>
+<h4>Офис продаж</h4>
+<p>Санкт-Петербург,<br>ул. Примерная, д. 5</p>Приём заказов 24/7</div>
+<div>
+<h4>Отдел отгрузки</h4>Подберём ближайший завод<br>к вашему объекту</div>
+<div>
+<h4>Реквизиты</h4>ООО «БЕТО.ON»<br>ИНН 0000000000<br>ОГРН 0000000000000</div>
+</div>
+<div class="footline">
+<span>© БЕТО.ON</span>
+<button onclick="document.querySelector('#themes').showModal()">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M12 22a1 1 0 0 1 0-20 10 9 0 0 1 10 9 5 5 0 0 1-5 5h-2.25a1.75 1.75 0 0 0-1.4 2.8l.3.4a1.75 1.75 0 0 1-1.4 2.8z"/>
+<circle cx="13.5" cy="6.5" r=".5" fill="currentColor"/>
+<circle cx="17.5" cy="10.5" r=".5" fill="currentColor"/>
+<circle cx="6.5" cy="12.5" r=".5" fill="currentColor"/>
+<circle cx="8.5" cy="7.5" r=".5" fill="currentColor"/>
+</svg> Выбрать палитру</button>
+</div>
+</div>
+</footer>
+<dialog id="themes">
+<div class="row">
+<h3>Цветовая палитра</h3>
+<button aria-label="Закрыть" onclick="this.closest('dialog').close()">
+<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M18 6 6 18"/>
+<path d="m6 6 12 12"/>
+</svg>
+</button>
+</div>
+<button data-themeid="0">
+<i>
+</i>Северная сталь — яркая</button>
+<button data-themeid="1">
+<i>
+</i>Нефрит</button>
+<button data-themeid="2">
+<i>
+</i>Графит и киноварь</button>
+</dialog>
+<div role="status" id="toast" hidden>
+</div>
+<script src="forms.js">
+</script>
+<script src="main.js">
+</script>
+</body>
+</html>
