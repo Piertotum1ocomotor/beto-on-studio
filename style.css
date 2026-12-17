@@ -578,7 +578,7 @@ body .fm-modal,body .fm-modal .fm-submit,body #themes{border-radius:6px}
 .side-link{position:absolute;right:-1.5%;top:21%;font-size:11px;display:flex;flex-direction:column;align-items:center;gap:10px;writing-mode:vertical-rl}
 .side-link i{width:1px;height:90px;background:var(--ink);position:relative}
 .side-link i:after{content:'';position:absolute;bottom:0;left:-3px;width:7px;height:7px;background:var(--accent);border-radius:50%}
-#production{isolation:isolate;position:relative;color:white;margin-top:-2.5vw;background:var(--ink);clip-path:polygon(0 0,26% 0,31% 15%,36% 15%,39% 3%,100% 3%,100% 100%,32% 100%,27% 89%,0 89%);border-radius:20px 20px 0 0}
+#production{isolation:isolate;position:relative;color:white;margin-top:max(-2.5vw,-44px);background:var(--ink);clip-path:polygon(0 0,26% 0,31% 15%,36% 15%,39% 3%,100% 3%,100% 100%,32% 100%,27% 89%,0 89%);border-radius:20px 20px 0 0}
 #production:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,var(--ink) 0%,transparent 31%,transparent 62%,var(--ink) 99%),url(assets/mix.webp) center 54%/cover;opacity:.92}
 #production .wrap{display:grid;grid-template-columns:31% 1fr 23%;min-height:clamp(360px,30vw,555px);align-items:stretch}
 #production .quality{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:18px;padding:28px 18px 58px 0}
@@ -791,31 +791,34 @@ body .fm-modal,body .fm-modal .fm-submit,body #themes{border-radius:6px}
 }
 
 .billboard{background:var(--light)}
-/* The image stays in the flow below the heading on phones. */
 .mixer{
   position:absolute;
   z-index:-2;
   pointer-events:none;
-  width:min(65vw,1066px);
+  width:min(63.5vw,1020px);
   right:max(-4.5vw,-74px);
-  bottom:0;
+  bottom:clamp(18px,1.4vw,24px);
   mix-blend-mode:multiply;
-  clip-path:polygon(0 0,100% 0,100% 100%,0 100%,2.5% 84%,0 80%);
+  filter:contrast(1.02);
 }
 .mixer img{display:block;width:100%;height:auto}
-/* Only tint the drum, discharge hopper and chute. Keep the lights and formwork intact. */
+/* Limit the accent to the drum, hopper and chute, preserving lights, timber and rebar. */
 .beton:is([data-theme="0"],[data-theme="1"]) .mixer::after{
   content:"";
   position:absolute;
   inset:0;
-  background:url(assets/mixer.webp) center/100% 100% no-repeat;
-  clip-path:polygon(0 14%,75% 14%,75% 56.5%,30% 56.5%,10% 75%,0 75%);
+  background:url(assets/mixer-full.webp) center/100% 100% no-repeat;
+  clip-path:polygon(10% 15%,74% 15%,74% 51%,33% 51%,17% 69%,10% 69%);
 }
 @media(max-width:1230px){
   .mixer{right:-3vw}
 }
 @media(min-width:741px) and (max-width:1050px){
-  .mixer{width:min(63vw,calc(99vw - 348px))}
+  .billboard p{max-width:40%;text-wrap:balance}
+  .mixer{width:min(63.5vw,calc(99vw - 344px));bottom:clamp(18px,calc(260px - 26vw),65px)}
+}
+@media(min-width:865px) and (max-width:1050px){
+  .billboard p br{display:inline}
 }
 @media(max-width:740px){
   .beton .billboard .indexline span{width:auto}
@@ -823,11 +826,10 @@ body .fm-modal,body .fm-modal .fm-submit,body #themes{border-radius:6px}
   .mixer{
     position:relative;
     width:min(96vw,510px);
-    margin:calc(max(-14vw,-75px) + 10px) 0 16px;
-    right:auto;
+    margin:max(-9vw,-48px) 0 0;
+    inset:auto;
     left:50%;
     transform:translateX(-50%);
-    clip-path:polygon(0 18%,100% 18%,100% 100%,4% 100%,0 95%,0 80%);
   }
   .beton .billboard p{max-width:100%;margin:0}
 }
